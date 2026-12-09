@@ -111,6 +111,9 @@ of them fail with doubled rows, which is the evidence that they test the mechani
 
 The pgoutput decoder and the change buffer have their own unit tests that need no database.
 
+The reasoning behind these tests, and two ways they could have passed for the wrong reason, is
+written up in [CRASH_TESTING.md](CRASH_TESTING.md).
+
 ## Limits
 
 These are deliberate cuts, not oversights:
